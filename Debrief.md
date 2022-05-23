@@ -41,4 +41,6 @@ Als elektrisch rijder, wil ik graag weten op welk moment er het minste fossiele 
 
 ## Gebruikers van het eindresultaat
 
+Eigenaren van elektrische auto's die willen weten hoe duurzaam het is als ze hun auto opladen aan een laadpaal.
+
 ## Relatie met andere projecten
