@@ -1,5 +1,11 @@
 ## Contactgegevens
 
+Victor Zumpolle: 
+victor@voorhoede.nl
+
+Tom Visser:
+tom.visser@gcrvn.com
+
 ## Achtergrondinformatie
 
 ## Opdrachtomschrijving
