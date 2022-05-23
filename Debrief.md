@@ -41,6 +41,8 @@ Dit is dan ook de aanleiding om met deze case aan de slag te gaan.
 
 ## Doelstelling
 
+De Green Caravan wil ervoor zorgen dat elektrische auto's zo fossielvrij hun auto kunnen opladen. Hierdoor wordt het aantal CO2, wat vrijkomt met het opladen van de auto, verminderd. Hier willen zij voor zorgen door een dienst aan te bieden waarmee de gebruikers een voor de laadpalen kunnen checken hoe fossielvrij deze is.
+
 ## Oplevering
 
 ## Randvoorwaarden
