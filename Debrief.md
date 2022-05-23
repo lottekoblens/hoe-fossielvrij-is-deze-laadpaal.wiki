@@ -12,10 +12,6 @@ De voorhoede is een digital agency die websites en apps bouwt.
 Ze maken web apps, websites, prototypes enzo. Verder onderzoeken, adviseren, bouwen, testen en doen ze nog veel meer! 
 Ze hebben de website van bijvoorbeeld Pathé thuis gemaakt en voor nog veel meer klanten.
 
-Nederland gaat in hoog tempo over op elektrisch rijden. Maar elektriciteit is nog niet fossielvrij. En met het laden van je elektrische auto stoot je dus CO2 uit. Hoeveel CO2 er vrijkomt hangt af van waar, wanneer en natuurlijk hoeveel energie (kWh) je laadt. Dus hoe weet je hoeveel CO2 er vrijkomt als je je elektrische auto in een specifieke laadpaal plugt?
-
-De Green Caravan heeft een datamodel ontwikkeld waarin energie-opwekking en -handel door heel Europa wordt gecombineerd met energie-mixen van energie-providers. Zo kun je tot op de laadpaal nauwkeurig opvragen hoeveel CO2, zon, wind, hydro, nucleair, kolen, gas en nog meer in een laadsessie zit. Green Caravan heeft niet alleen historische data, maar ook voorspellingen voor de nabije toekomst.
-
 ## Opdrachtomschrijving
 
 Ontwerp en ontwikkel een web applicatie die inzicht geeft in het gebruik van fossiele brandstoffen voor laadsessies van elektrische auto's
@@ -36,6 +32,12 @@ Als elektrisch rijder, wil ik graag weten bij welke laadpaal ik het meest duurza
 Als elektrisch rijder, wil ik graag weten op welk moment er het minste fossiele elektriciteit uit mijn laadpaal komt, zodat ik mijn auto zo duurzaam mogelijk oplaadt.
 
 ## Aanleiding
+
+Omdat Nederland in een hoog tempo over gaat op elektrisch rijden, is het goed om te kijken naar hoe fossielvrij dit nou eigenlijk is.
+Ook stoot je met het laden van je elektrische auto CO2 uit. Hoeveel CO2 er vrijkomt hangt af van waar, wanneer en natuurlijk hoeveel energie (kWh) je laadt. Dus hoe weet je hoeveel CO2 er vrijkomt als je je elektrische auto in een specifieke laadpaal plugt?
+
+De Green Caravan heeft een datamodel ontwikkeld waarin energie-opwekking en -handel door heel Europa wordt gecombineerd met energie-mixen van energie-providers. Zo kun je tot op de laadpaal nauwkeurig opvragen hoeveel CO2, zon, wind, hydro, nucleair, kolen, gas en nog meer in een laadsessie zit. Green Caravan heeft niet alleen historische data, maar ook voorspellingen voor de nabije toekomst.
+Dit is dan ook de aanleiding om met deze case aan de slag te gaan.
 
 ## Doelstelling
 
