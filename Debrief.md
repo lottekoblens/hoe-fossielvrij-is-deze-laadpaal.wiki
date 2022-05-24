@@ -37,6 +37,10 @@ Als elektrisch rijder, wil ik graag weten bij welke laadpaal ik het meest duurza
 
 Als elektrisch rijder, wil ik graag weten op welk moment er het minste fossiele elektriciteit uit mijn laadpaal komt, zodat ik mijn auto zo duurzaam mogelijk oplaadt.
 
+4. Hoe maak je CO2-data van het laadnetwerk en van individuele laadsessies op een aantrekkelijke manier beschikbaar. 
+
+Welke verhalen kan je vertellen over de collectieve data over de tijd, over aantallen laadsessies, over gemiddelde laadtijd, over verschillen in CO2-uitstoot. Wat is hierin mogelijk, wat zijn hierin afwegingen die er toe doen voor een elektrische rijder en gebruiker van CO2-Smart Charging.
+
 ## Aanleiding
 
 Omdat Nederland in een hoog tempo over gaat op elektrisch rijden, is het goed om te kijken naar hoe fossielvrij dit nou eigenlijk is.
