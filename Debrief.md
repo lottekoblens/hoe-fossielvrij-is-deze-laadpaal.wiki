@@ -58,12 +58,13 @@ De Green Caravan wil ervoor zorgen dat elektrische auto's zo fossielvrij hun aut
 Donderdag 23 juni moet het project opgeleverd worden.
 
 - Project staat op github
-- Project staat live
+- Project is live te bekijken
 - Project is goed gedocumenteerd
 
 ## Randvoorwaarden
 
-
+- Meetings met opdrachtgever om feedback te ontvangen
+- Vragen stellen via Slack
 
 ## Gebruikers van het eindresultaat
 
