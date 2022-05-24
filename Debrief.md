@@ -8,9 +8,15 @@ tom.visser@gcrvn.com
 
 ## Achtergrondinformatie
 
+**De Voorhoede**
+
 De voorhoede is een digital agency die websites en apps bouwt. 
 Ze maken web apps, websites, prototypes enzo. Verder onderzoeken, adviseren, bouwen, testen en doen ze nog veel meer! 
 Ze hebben de website van bijvoorbeeld Pathé thuis gemaakt en voor nog veel meer klanten.
+
+**Green Caravan**
+
+Bij Green Caravan is het de missie om alle elektrische voertuigen CO2 neutraal te laten rijden en hierbij fossielvrij te laten laden. Dit willen zij bereiken door het aanbieden van smart-charging diensten en fossielvrije laadoplossingen.
 
 ## Opdrachtomschrijving
 
