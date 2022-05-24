@@ -66,7 +66,7 @@ Donderdag 23 juni moet het project opgeleverd worden.
 - Er zijn vier meetings met opdrachtgever gepland om feedback te ontvangen. Deze meetings vinden plaats op het kantoor van De Voorhoede.
 - Vragen kunnen gesteld worden via Slack aan zowel Tom (als het gaat om elektrisch laden, de gebruikers e.d.) en Victor (technische vragen)
 
-Meetings: 
+**Meetings: **
 - Maandag 30 mei 14.00 uur
 - Vrijdag 3 juni 15.30 uur
 - Vrijdag 10 juni 15.30 uur
