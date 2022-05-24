@@ -63,7 +63,7 @@ Donderdag 23 juni moet het project opgeleverd worden.
 
 ## Randvoorwaarden
 
-- Meetings met opdrachtgever om feedback te ontvangen
+- Er zijn vier meetings met opdrachtgever gepland om feedback te ontvangen. Deze meetings vinden plaats op het kantoor van De Voorhoede.
 - Vragen kunnen gesteld worden via Slack aan zowel Tom (als het gaat om elektrisch laden, de gebruikers e.d.) en Victor (technische vragen)
 
 ## Gebruikers van het eindresultaat
