@@ -59,12 +59,12 @@ Donderdag 23 juni moet het project opgeleverd worden.
 
 - Project staat op github
 - Project is live te bekijken
-- Project is goed gedocumenteerd
+- Project is goed gedocumenteerd (wiki & readme)
 
 ## Randvoorwaarden
 
 - Meetings met opdrachtgever om feedback te ontvangen
-- Vragen stellen via Slack
+- Vragen kunnen gesteld worden via Slack aan zowel Tom (als het gaat om elektrisch laden, de gebruikers e.d.) en Victor (technische vragen)
 
 ## Gebruikers van het eindresultaat
 
