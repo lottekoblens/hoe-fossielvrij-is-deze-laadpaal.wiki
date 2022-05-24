@@ -61,18 +61,22 @@ Donderdag 23 juni moet het project opgeleverd worden.
 - Project is live te bekijken
 - Project is goed gedocumenteerd (wiki & readme)
   - Design Rationale
+    
     In de Design Rationale schrijf je de [debriefing](https://github.com/cmda-minor-web/meesterproef-2122/blob/main/Debriefing.md), de 
     probleem-definitie, toon je de oplossing en schrijf je een uitleg van de code. De Design Rationale is een verantwoording van je ontwerp. 
     Als je in een team werkt kun je de Design Rationale als team schrijven. (TIP: Doe dit dan in de project repo)
   - Product Biografie
+    
     In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de 
     planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook 
     als je in een team werkt.
   - Reflectie op eigen niveau
+    
     Aan het eind van het project reflecteer je systematisch op je werk en het proces. Aan de hand van de vak-rubrics schrijf je welke vakken 
     wel of niet aan bod zijn gekomen en waarom. Zo krijg je een goed beeld van je eigen niveau, mogelijke aandachtspunten in techniek, 
     interactie en/of aspecten van het design-proces waar je je nog op kan verbeteren.
   - Een blije klant
+    
     Voor de klant werk je aan een bestaand product of maak je een (werkend) prototype. Gericht op een bepaalde gebruikersgroep, geschikt voor 
     verschillende apparaten, met echte data, én een goede UX. (Jeweettoch) Een blije klant is een goede klant. Soms ontkom je er niet aan dat 
     je een beetje eigenwijs moet doen. Dan doe je juist niet wat de klant wil en probeer je de opdrachtgever te overtuigen met een proof-of- 
