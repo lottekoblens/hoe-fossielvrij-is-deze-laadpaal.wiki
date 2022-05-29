@@ -111,4 +111,4 @@ socket.on('show-charge-points', data => {
 })
 ```
 
-Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker, hiervoor gebruik ik sockets.
+Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker. Hiervoor gebruik ik sockets, zodat ik de latitude en longitude kon gebruiken bij het ophalen van laadpunten vanuit de Shell Recharge API.
