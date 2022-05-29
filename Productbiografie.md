@@ -10,7 +10,7 @@ Omdat ik de laadpalen op een kaart wil gaan tonen, besluit ik om daar ook een AP
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/Kaart.png" width="650">
 
-Met deze API kan je ook punten aan je kaart toevoegen. Dit was wederom best wel lastig. Ik moet eerst de data uit de shell recharge API krijgen en daarna moest ik dit zo omzetten dat de punten ook daadwerkelijk op de kaart getoond zouden worden.
+Met deze API kan je ook punten aan je kaart toevoegen. Dit was wederom best wel lastig. Ik moet eerst de data uit de shell recharge API krijgen en daarna moest ik dit zo omzetten dat de punten ook daadwerkelijk op de kaart getoond zouden worden. Hieronder is de code te zien waarmee ik zowel de punten op de kaart heb kunnen zetten als de popup die opent als je op een punt klikt.
 
 ```js
 const socket = io();
@@ -110,3 +110,5 @@ socket.on('show-charge-points', data => {
 
 })
 ```
+
+Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker, hiervoor gebruik ik sockets.
