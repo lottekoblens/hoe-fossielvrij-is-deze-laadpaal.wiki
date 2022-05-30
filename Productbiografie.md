@@ -120,7 +120,8 @@ Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker. Hiervoo
 
 ## Tweede sprint
 
-Deze week wil ik het volgende doen:
+
+### Planning tweede sprint:
 
 * Pop-ups maken bij de laadpunten
 * Uitvinden met welke data ik de duurzaamheid van een laadpaal kan bepalen
