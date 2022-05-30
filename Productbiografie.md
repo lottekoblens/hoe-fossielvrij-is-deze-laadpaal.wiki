@@ -1,4 +1,4 @@
-## Week 1:
+## Eerste sprint:
 
 De eerste dag van het project kregen we uitleg over het project en gingen we met de opdrachtgever kennismaken en de opdracht bespreken. Het kennismaken was erg leuk en de opdracht is mij goed duidelijk geworden. Tevens hebben we tijdens deze meeting de data gezien waarmee we moeten gaan werken bij dit project. Dat vind ik er op het eerste gezicht nog best wel lastig uitzien. Maar ik ben daar in de volgende twee dagen mee gaan stoeien en heb daar wel een goed begin mee kunnen maken. 
 
@@ -112,3 +112,11 @@ socket.on('show-charge-points', data => {
 ```
 
 Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker. Hiervoor gebruik ik sockets, zodat ik de latitude en longitude kon gebruiken bij het ophalen van laadpunten vanuit de Shell Recharge API.
+
+## Tweede sprint
+
+Deze week wil ik het volgende doen:
+
+* Pop-ups maken bij de laadpunten
+* Uitvinden met welke data ik de duurzaamheid van een laadpaal kan bepalen
+* Op papier zetten hoe ik voor de gebruiker inzichtelijk ga maken hoe niet duurzaam of duurzaam het laden is bij de laadpaal die ze kiezen.
