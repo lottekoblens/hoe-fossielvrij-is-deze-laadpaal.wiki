@@ -128,3 +128,26 @@ Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker. Hiervoo
 * Op papier zetten hoe ik voor de gebruiker inzichtelijk ga maken hoe niet duurzaam of duurzaam het laden is bij de laadpaal die ze kiezen.
 
 De pop-ups bij de laadpunten werken nu en tonen voor nu alleen de provider van de laadpaal en of de laadpaal beschikbaar is of niet. Dit is niet wat ik er uiteindelijk in wil hebben staan, maar omdat het data ophalen voor de duurzaamheid nog niet is gelukt is het voor nu even zo. Verder heb ik een zoekveld toegevoegd, waarmee men op locatie kan zoeken. Wat ik nu nog voor elkaar wil krijgen, is dat op het moment dat je zoekt dat dan de laadpunten bij die locatie worden getoond.
+
+En dag nadat ik de zoekfunctie had toegevoegd, is het me gelukt om dan ook de laadpalen bij die locatie in te laden. Dit doe ik op de volgende manier:
+```js
+const geocoder = new MapboxGeocoder({
+    // Initialize the geocoder
+    accessToken: mapboxgl.accessToken, // Set the access token
+    mapboxgl: mapboxgl, // Set the mapbox-gl instance
+    marker: true // Do not use the default marker style
+});
+
+// Add the geocoder to the map
+map.addControl(geocoder);
+geocoder.on('result', (e) => {
+
+    const longitude = e.result.center[0];
+    const latitude = e.result.center[1];
+
+    socket.emit('location', {
+        latitude,
+        longitude
+    })
+})
+```
