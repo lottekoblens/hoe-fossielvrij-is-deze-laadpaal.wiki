@@ -126,3 +126,5 @@ Bij het laden van de laadpalen kijk ik naar de locatie van de gebruiker. Hiervoo
 * Pop-ups maken bij de laadpunten
 * Uitvinden met welke data ik de duurzaamheid van een laadpaal kan bepalen
 * Op papier zetten hoe ik voor de gebruiker inzichtelijk ga maken hoe niet duurzaam of duurzaam het laden is bij de laadpaal die ze kiezen.
+
+De pop-ups bij de laadpunten werken nu en tonen voor nu alleen de provider van de laadpaal en of de laadpaal beschikbaar is of niet. Dit is niet wat ik er uiteindelijk in wil hebben staan, maar omdat het data ophalen voor de duurzaamheid nog niet is gelukt is het voor nu even zo. Verder heb ik een zoekveld toegevoegd, waarmee men op locatie kan zoeken. Wat ik nu nog voor elkaar wil krijgen, is dat op het moment dat je zoekt dat dan de laadpunten bij die locatie worden getoond.
