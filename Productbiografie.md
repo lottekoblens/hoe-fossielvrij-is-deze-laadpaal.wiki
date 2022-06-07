@@ -255,3 +255,4 @@ Op dit moment ziet de website er op deze manier uit. Ik heb nu informatie over d
 * Schaal voor de duurzaamheid maken
 * Duurzaamheid koppelen aan laadpalen
 * De iconen weergeven op basis van de duurzaamheid
+* Popup de laadpalen zijn op dit moment duurzaam/niet duurzaam op basis van gemiddelde
