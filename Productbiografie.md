@@ -245,4 +245,13 @@ Verder heb ik de energieproviders aan de laadpalen gekoppeld en op die manier oo
 Ik vind dit zelf nog niet de meest mooie code, maar weet op dit moment nog geen betere manier om het te schrijven.
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/proces-week2.png" width="400">
+
 Op dit moment ziet de website er op deze manier uit. Ik heb nu informatie over de laadpaal in de popup bij de laadpaal gezet. Uiteindelijk ben ik van plan om dit visueel weer te geven.
+
+## Derde sprint
+
+### Planning derde sprint:
+
+* Schaal voor de duurzaamheid maken
+* Duurzaamheid koppelen aan laadpalen
+* De iconen weergeven op basis van de duurzaamheid
