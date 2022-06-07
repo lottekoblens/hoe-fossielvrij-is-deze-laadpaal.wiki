@@ -151,3 +151,95 @@ geocoder.on('result', (e) => {
     })
 })
 ```
+
+Verder heb ik de energieproviders aan de laadpalen gekoppeld en op die manier ook de gram COs per kWh aan de laadpaal gekoppeld. Dat heb ik op deze manier gedaan:
+```js
+.then(data => data.map(data => {
+            let operatorName = data.operatorName;
+            if (operatorName == 'PitPoint') {
+                data.operatorName = 'TotalGasPower';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Allego') {
+                data.operatorName = 'Vattenfall';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Community by Shell Recharge') {
+                data.operatorName = 'EnergieDirect';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'EV-Box') {
+                data.operatorName = 'Engie';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Alfen') {
+                data.operatorName = 'Vandebron';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'E-Flux') {
+                data.operatorName = 'BudgetEnergie';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'LastMileSolutions') {
+                data.operatorName = 'Engie';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Fastned') {
+                data.operatorName = 'GreenChoice';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'BlueMarble Charging') {
+                data.operatorName = 'Sepa';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Shell Regarge') {
+                data.operatorName = 'EnergieDirect';
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Eneco') {
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            } else if (operatorName == 'Vattenfall') {
+                SUSTAINDATA.find((SUSTAINDATA) => {
+                    if (SUSTAINDATA.name == data.operatorName) {
+                        data.sustain = SUSTAINDATA.sustain
+                    }
+                })
+            }
+            return data;
+```
+
+Ik vind dit zelf nog niet de meest mooie code, maar weet op dit moment nog geen betere manier om het te schrijven.
