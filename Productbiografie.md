@@ -256,3 +256,5 @@ Op dit moment ziet de website er op deze manier uit. Ik heb nu informatie over d
 * Duurzaamheid koppelen aan laadpalen
 * De iconen weergeven op basis van de duurzaamheid
 * Popup de laadpalen zijn op dit moment duurzaam/niet duurzaam op basis van gemiddelde
+
+Het is me gelukt op de duurzaamheid te koppelen aan de laadpalen. Dit is wel lastig geweest, maar ik ben blij dat het is gelukt. Ik moest de data van de providers met de waarde van de hoeveelheid CO2 per kWh. 
