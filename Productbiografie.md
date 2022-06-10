@@ -257,4 +257,36 @@ Op dit moment ziet de website er op deze manier uit. Ik heb nu informatie over d
 * De iconen weergeven op basis van de duurzaamheid
 * Popup de laadpalen zijn op dit moment duurzaam/niet duurzaam op basis van gemiddelde
 
-Het is me gelukt op de duurzaamheid te koppelen aan de laadpalen. Dit is wel lastig geweest, maar ik ben blij dat het is gelukt. Ik moest de data van de providers met de waarde van de hoeveelheid CO2 per kWh. 
+Het is me gelukt op de duurzaamheid te koppelen aan de laadpalen. Dit is wel lastig geweest, maar ik ben blij dat het is gelukt. Ik moest de data van de providers met de waarde van de hoeveelheid CO2 per kWh koppelen aan de laadpalen die die provider hebben. 
+
+Verder is het me ook gelukt om verschillende markers aan de kaart toe te voegen, zodat ik nu dus zowel rode als groene iconen op de kaart heb. Dit heeft best wel lang geduurd, omdat er op internet veel stond over layers en dat je het daarmee kon doen. Maar dat werkte niet bij mij. Uiteindelijk heb ik het op deze manier gedaan:
+
+```js
+const generateMapMarkers = (geojson, average) => {
+        geojson.features.forEach((singleMarker) => {
+            const HTMLMarker = document.createElement('div')
+            if (singleMarker.properties.sustainability <= average) {
+                HTMLMarker.className = 'custom-marker-green';
+            } else if (singleMarker.properties.sustainability >= average) {
+                HTMLMarker.className = 'custom-marker-red';
+            }
+
+            const marker = new mapboxgl.Marker(HTMLMarker, {
+                    scale: 0.5,
+                })
+                .setLngLat([singleMarker.geometry.coordinates[0], singleMarker.geometry.coordinates[1]]).setPopup(
+                    new mapboxgl.Popup({
+                        offset: 25
+                    }) // add popups
+                    .setHTML(
+                        `<h3>${singleMarker.properties.title}</h3><p>${singleMarker.properties.description}</p><a id="startLoading" href="/laadsessie">Start laden</a>`
+                    )
+                )
+                .addTo(map);
+        })
+    }
+```
+
+Hierbij zeg ik dus als de waarde van de sustainability kleiner is dan het gemiddelde, dan moet je de markers de class 'custom-marker-green' geven. Als de waarde groter is dan het gemiddelde dan moet je de markers de class 'custom-marker-red' geven. Hiermee zorg ik er dus voor dat er verschillende markers op de kaart getoond worden. Dit is tevens ook te zien in de afbeeldingen hieronder. 
+
+<img src="" width="350"><img src="" width="350">
