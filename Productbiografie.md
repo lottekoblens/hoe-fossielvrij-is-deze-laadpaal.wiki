@@ -289,4 +289,4 @@ const generateMapMarkers = (geojson, average) => {
 
 Hierbij zeg ik dus als de waarde van de sustainability kleiner is dan het gemiddelde, dan moet je de markers de class 'custom-marker-green' geven. Als de waarde groter is dan het gemiddelde dan moet je de markers de class 'custom-marker-red' geven. Hiermee zorg ik er dus voor dat er verschillende markers op de kaart getoond worden. Dit is tevens ook te zien in de afbeeldingen hieronder. 
 
-<img src="" width="350"><img src="" width="350">
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/welkom-week3.png" width="350"><img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/map-week3.png" width="350">
