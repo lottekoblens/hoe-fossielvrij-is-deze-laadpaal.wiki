@@ -303,4 +303,5 @@ In de eerste afbeelding is ook te zien dat ik een zero state heb toegevoegd. Ik 
 * Popup toevoegen wanneer gebruiker locatie delen niet heeft toegestaan, uitleggen dat ze dit wel kunnen doen of dat ze de zoekfunctie kunnen gebruiken
 
 Deze week heb ik de popup toegevoegd voor wanneer de gebruiker het delen van de locatie niet heeft toegestaan, zoals hieronder te zien is.
+
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popup-location.png" width="350">
