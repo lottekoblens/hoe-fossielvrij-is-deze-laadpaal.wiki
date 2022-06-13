@@ -292,3 +292,9 @@ Hierbij zeg ik dus als de waarde van de sustainability kleiner is dan het gemidd
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/welkom-week3.png" width="350"><img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/map-week3.png" width="350">
 
 In de eerste afbeelding is ook te zien dat ik een zero state heb toegevoegd. Ik leg hierbij de gebruikers uit waar de applicatie voor dient en hoe ze de applicatie kunnen gebruiken.
+
+## Vierde sprint
+
+### Planning vierde sprint: 
+* Oranje iconen toevoegen door schaal aan te passen
+* Customer journey compleet maken
