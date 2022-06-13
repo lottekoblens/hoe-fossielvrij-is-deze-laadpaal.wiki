@@ -298,3 +298,5 @@ In de eerste afbeelding is ook te zien dat ik een zero state heb toegevoegd. Ik 
 ### Planning vierde sprint: 
 * Oranje iconen toevoegen door schaal aan te passen
 * Customer journey compleet maken
+* Service worker toevoegen voor offline pagina
+* Manifest.json file toevoegen zodat gebruiker website op beginscherm kan zetten 
