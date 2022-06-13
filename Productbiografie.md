@@ -300,3 +300,4 @@ In de eerste afbeelding is ook te zien dat ik een zero state heb toegevoegd. Ik 
 * Customer journey compleet maken
 * Service worker toevoegen voor offline pagina
 * Manifest.json file toevoegen zodat gebruiker website op beginscherm kan zetten 
+* Popup toevoegen wanneer gebruiker locatie delen niet heeft toegestaan, uitleggen dat ze dit wel kunnen doen of dat ze de zoekfunctie kunnen gebruiken
