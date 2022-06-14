@@ -305,3 +305,7 @@ In de eerste afbeelding is ook te zien dat ik een zero state heb toegevoegd. Ik 
 Deze week heb ik de popup toegevoegd voor wanneer de gebruiker het delen van de locatie niet heeft toegestaan, zoals hieronder te zien is.
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popup-location.png" width="350">
+
+Daarbij heb ik een service worker toegevoegd voor het renderen van een offline pagina en heb ik het manifest.json bestand toegevoegd. Door het toevoegen van het bestand manifest.json kan de gebruiker als het ware de website op zijn haar beginscherm plaatsen. Dit geeft dan het gevoel van een app. 
+
+De oranje iconen zijn ook toegevoegd als tussenstap tussen wel en niet duurzaam.
