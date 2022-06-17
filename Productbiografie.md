@@ -309,3 +309,7 @@ Deze week heb ik de popup toegevoegd voor wanneer de gebruiker het delen van de 
 Daarbij heb ik een service worker toegevoegd voor het renderen van een offline pagina en heb ik het manifest.json bestand toegevoegd. Door het toevoegen van het bestand manifest.json kan de gebruiker als het ware de website op zijn haar beginscherm plaatsen. Dit geeft dan het gevoel van een app. 
 
 De oranje iconen zijn ook toegevoegd als tussenstap tussen wel en niet duurzaam.
+
+Verder heb ik nog verschillende pagina's toegevoegd. Als je op een groen icoon klikt, dan ga je naar deze pagina:
+
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-duurzaam.png" width="350">
