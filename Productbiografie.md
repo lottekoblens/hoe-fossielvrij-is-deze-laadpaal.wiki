@@ -314,10 +314,16 @@ Verder heb ik nog verschillende pagina's toegevoegd. Als je op een groen icoon k
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-duurzaam.png" width="350">
 
+Hierop geef ik de gebruiker een beloning in de vorm van punten. Hiermee kan de gebruiker sparen voor het planten van een nieuwe boom. Daarmee probeer ik dus de gebruiker te motiveren om voor een zo duurzaam mogelijke laadpaal te kiezen. 
+
 Als je op de oranje iconen klikt, kom je op deze pagina:
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-redelijkduurzaam.png" width="350">
 
+Op deze pagina probeer ik de gebruiker te motiveren om te kiezen voor een duurzamere laadpaal. Ik laat voor nu een afbeelding zien waarop een groene laadpaal getoond wordt. Dit wil ik nog met echte data e.d. maar voor nu heb ik dat nog niet werkend. Verder heb ik een animatie van een boom die zijn blaadjes verliest toegevoegd om de gebruiker te laten zien dat deze laadsessie niet goed is voor het klimaat.
+
 Als je op de rode iconen klikt, kom je op deze pagina:
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-nietduurzaam.png" width="350">
+
+Op deze pagina probeer ik ook de gebruiker te motiveren om te kiezen voor een duurzamere laadpaal. Ik laat voor nu een afbeelding zien waarop een groene laadpaal getoond wordt. Dit wil ik nog met echte data e.d. maar voor nu heb ik dat nog niet werkend. Verder heb ik een animatie van een boom die zijn blaadjes verliest toegevoegd om de gebruiker te laten zien dat deze laadsessie niet goed is voor het klimaat.
