@@ -313,3 +313,11 @@ De oranje iconen zijn ook toegevoegd als tussenstap tussen wel en niet duurzaam.
 Verder heb ik nog verschillende pagina's toegevoegd. Als je op een groen icoon klikt, dan ga je naar deze pagina:
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-duurzaam.png" width="350">
+
+Als je op de oranje iconen klikt, kom je op deze pagina:
+
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-redelijkduurzaam.png" width="350">
+
+Als je op de rode iconen klikt, kom je op deze pagina:
+
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-nietduurzaam.png" width="350">
