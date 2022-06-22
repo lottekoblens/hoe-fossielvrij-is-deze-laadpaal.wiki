@@ -8,11 +8,11 @@ As an electric driver, I would like to know at which charging station I can char
 
 This is what I created: 
 
-<img src="/public/images/project.gif" width="350" alt="gif of application">
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/project.gif" width="350" alt="gif of application">
 
 To introduce the user to the application there is a zero state. 
 
-<img src="/public/images/zerostate.png" width="300">
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/zerostate.png" width="300">
 
 Then on the next page I create map of the Netherlands. To create the map I used mapbox. The map is created with the following code:
 
@@ -473,4 +473,4 @@ To connect the provider of the charging station to the provider of the API of th
 
 Then on the last line I send the data back to the client, so that I can render the charging stations on the map. To make sure that all the users, also people who are colorblind, will understand which charging stations are sustainable or unsustainable I used color and icons to display the sustainability. 
 
-<img src="/public/images/icons.png" width="300">
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/icons.png" width="300">
