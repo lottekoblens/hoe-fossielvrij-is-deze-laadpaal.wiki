@@ -6,7 +6,7 @@ The user story I chose is:
 
 As an electric driver, I would like to know at which charging station I can charge most sustainably, so that I can charge my car as sustainably as possible.
 
-This is what I created: 
+To help the user to find the most sustainable charging station, this is what I created:
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/project.gif" width="350" alt="gif of application">
 
