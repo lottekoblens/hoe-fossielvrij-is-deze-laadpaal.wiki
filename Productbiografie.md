@@ -327,3 +327,31 @@ Als je op de rode iconen klikt, kom je op deze pagina:
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-nietduurzaam.png" width="350">
 
 Op deze pagina probeer ik ook de gebruiker te motiveren om te kiezen voor een duurzamere laadpaal. Ik laat voor nu een afbeelding zien waarop een groene laadpaal getoond wordt. Dit wil ik nog met echte data e.d. maar voor nu heb ik dat nog niet werkend. Verder heb ik een animatie van een boom die zijn blaadjes verliest toegevoegd om de gebruiker te laten zien dat deze laadsessie niet goed is voor het klimaat.
+
+## Reflectie
+
+Aan het eind van het project reflecteer je systematisch op je werk en het proces. Aan de hand van de vak-rubrics schrijf je welke vakken wel of niet aan bod zijn gekomen en waarom. Zo krijg je een goed beeld van je eigen niveau, mogelijke aandachtspunten in techniek, interactie en/of aspecten van het design-proces waar je je nog op kan verbeteren.
+
+### Hoe is het project gegaan?
+
+### Reflectie per vak
+
+1. CSS To The Rescue
+
+Custom properties
+
+2. WAFS
+
+3. Browser Technologies
+
+4. Progressive Web App
+
+Service worker en manifest.json
+
+5. Real Time Web
+
+Sockets
+
+6. Human Centered Design
+
+Iconen niet alleen met kleur maar ook met herkenbare afbeeldingen die de mate van duurzaamheid voorstellen. 
