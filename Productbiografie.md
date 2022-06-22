@@ -348,6 +348,21 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 3. Browser Technologies
 
+   Custom properties worden niet overal goed ondersteund. Daarom heb ik een fallback toegevoegd voor elementen die kleuren of waardes krijgen door middel van custom properties. Zodat wanneer deze niet ondersteund worden, de elementen wel nog een kleur hebben. Daarnaast heb ik @supports en @supports not gebruikt in mijn CSS. 
+
+   Verder heb ik in mijn JavaScript ook feature detection toegepast. Zoals bijvoorbeeld hier:
+
+   ```js 
+   const getUserLocation = () => {
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(userPosition, ErrorPermissionDenied);
+        } else {
+            errorMessage.innerHTML = 'The browser does not support geolocation';
+        }
+    }
+   ```
+   Hiermee check ik eerst of navigator.geolocation ondersteund wordt. Als dat zo is dan wordt de code uitgevoerd. Als het niet zo is dan wordt de errorMessage 'The browser does not support geolocation' getoond. 
+
 4. Progressive Web Apps
 
    Om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een iPhone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
