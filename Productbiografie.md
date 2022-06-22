@@ -338,15 +338,19 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 1. CSS To The Rescue
 
-   Custom properties
+   In dit project heb ik een aantal technieken gebruikt die ik bij het vak CSS To The Rescue heb geleerd. Zo maak ik bijvoorbeeld gebruik van custom properties om kleuren te definiëren die ik vaak gebruik en ook de waarde voor de border-radius die ik in dit project voor veel elementen gebruik heb ik in een custom property gezet. Hierdoor kan je als je een kleur wil aanpassen dit eenvoudig op    één plek aanpassen en wordt het op alle elementen waar die kleur op staat aangepast. Hierdoor maak ik het mezelf makkelijker.
+
+   Verder heb ik ook een animatie van een boom toegevoegd, waarbij ik gebruik maak van de animation-delay waar ik in het vak CSS To The Rescue ook kennis mee had gemaakt. 
+
+   Daarnaast zorg ik voor een aangename ervaring doordat de inhoud, vorm en interactie één geheel vormen.
 
 2. WAFS
 
 3. Browser Technologies
 
-4. Progressive Web App
+4. Progressive Web Apps
 
-   Service worker en manifest.json
+   Om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een Iphone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
 
 5. Real Time Web
 
