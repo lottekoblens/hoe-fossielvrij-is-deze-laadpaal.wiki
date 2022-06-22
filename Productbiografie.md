@@ -346,6 +346,8 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 2. WAFS
 
+   Ik ben mijn code in de laatste week gaan refactoren en heb mijn client side JavaScript opgedeeld in modules. Eerst was het namelijk één lang JavaScript bestand en dat werd heel erg onoverzichtelijk. Dat is dan ook de reden dat ik mijn code in modules heb gezet.
+
 3. Browser Technologies
 
    Custom properties worden niet overal goed ondersteund. Daarom heb ik een fallback toegevoegd voor elementen die kleuren of waardes krijgen door middel van custom properties. Zodat wanneer deze niet ondersteund worden, de elementen wel nog een kleur hebben. Daarnaast heb ik @supports en @supports not gebruikt in mijn CSS. 
