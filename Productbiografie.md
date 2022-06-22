@@ -338,7 +338,7 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 1. CSS To The Rescue
 
-Custom properties
+   Custom properties
 
 2. WAFS
 
@@ -346,12 +346,14 @@ Custom properties
 
 4. Progressive Web App
 
-Service worker en manifest.json
+   Service worker en manifest.json
 
 5. Real Time Web
 
-Sockets
+   Sockets
 
 6. Human Centered Design
 
-Iconen niet alleen met kleur maar ook met herkenbare afbeeldingen die de mate van duurzaamheid voorstellen. 
+   Ik heb tijdens het vak Human Centered Design een trainingsschema ontworpen voor Larissa, een topsportster die blind is. Daarin heb ik dus een schema gemaakt die voor haar heel goed te gebruiken was. Bij dit project was het alleen wat minder belangrijk om voor een blind persoon deze applicatie te maken, want mensen die niks kunnen zien mogen ook niet autorijden. Wel heb ik een aantal eenvoudige dingen toegevoegd die het makkelijker maken om met behulp van de tab-toets gemakkelijker door de app heen te gaan. Dit heb ik gedaan door ```tabindex``` toe te voegen. Op de kaart was dit overigens wat lastiger om goed voor elkaar te krijgen. 
+
+Verder heb ik op de kaart verschillende iconen staan voor de laadpalen. Hiermee beeld ik uit hoe duurzaam een laadpaal is. Deze iconen hebben kleuren: rood, oranje en groen. Maar om rekening te houden met mensen die kleurenblind zijn, heb ik in deze iconen ook afbeeldingen geplaatst waaruit de gebruiker ook kan opmaken of het om een duurzame of niet duurzame laadpaal gaat. 
