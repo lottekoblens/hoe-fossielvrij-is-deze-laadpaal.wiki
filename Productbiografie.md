@@ -357,11 +357,12 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
         if (navigator.geolocation) {
             navigator.geolocation.getCurrentPosition(userPosition, ErrorPermissionDenied);
         } else {
-            errorMessage.innerHTML = 'De browser support geolocation niet';
+            popupErrorSupport.style.display = 'block';
         }
     }
    ```
-   Hiermee check ik eerst of navigator.geolocation ondersteund wordt. Als dat zo is dan wordt de code uitgevoerd. Als het niet zo is dan wordt de errorMessage 'De browser support geolocation niet' getoond. 
+   Hiermee check ik eerst of navigator.geolocation ondersteund wordt. Als dat zo is dan wordt de code uitgevoerd. Als het niet zo is dan wordt 
+ er een popup getoond waarin staat: 'De browser support geolocation niet'. 
 
 4. Progressive Web Apps
 
