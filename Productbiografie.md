@@ -336,7 +336,7 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 ### Reflectie per vak
 
-1. CSS To The Rescue
+1. **CSS To The Rescue**
 
    In dit project heb ik een aantal technieken gebruikt die ik bij het vak CSS To The Rescue heb geleerd. Zo maak ik bijvoorbeeld gebruik van custom properties om kleuren te definiëren die ik vaak gebruik en ook de waarde voor de border-radius die ik in dit project voor veel elementen gebruik heb ik in een custom property gezet. Hierdoor kan je als je een kleur wil aanpassen dit eenvoudig op    één plek aanpassen en wordt het op alle elementen waar die kleur op staat aangepast. Hierdoor maak ik het mezelf makkelijker.
 
@@ -344,11 +344,11 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
    Daarnaast zorg ik voor een aangename ervaring doordat de inhoud, vorm en interactie één geheel vormen.
 
-2. WAFS
+2. **WAFS**
 
    Ik ben mijn code in de laatste week gaan refactoren en heb mijn client side JavaScript opgedeeld in modules. Eerst was het namelijk één lang JavaScript bestand en dat werd heel erg onoverzichtelijk. Dat is dan ook de reden dat ik mijn code in modules heb gezet.
 
-3. Browser Technologies
+3. **Browser Technologies**
 
    Custom properties worden niet overal goed ondersteund. Daarom heb ik een fallback toegevoegd voor elementen die kleuren of waardes krijgen door middel van custom properties. Zodat wanneer deze niet ondersteund worden, de elementen wel nog een kleur hebben. Daarnaast heb ik @supports en @supports not gebruikt in mijn CSS. 
 
@@ -366,17 +366,17 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
    Hiermee check ik eerst of navigator.geolocation ondersteund wordt. Als dat zo is dan wordt de code uitgevoerd. Als het niet zo is dan wordt 
  er een popup getoond waarin staat: 'De browser support geolocation niet'. 
 
-4. Progressive Web Apps
+4. **Progressive Web Apps**
 
    Om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een iPhone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
 
    Daarnaast heb ik de package compression gebruikt. Daarmee worden verzoeken die door de middleware gaan, gecomprimeerd.
 
-5. Real Time Web
+5. **Real Time Web**
 
    Sockets
 
-6. Human Centered Design
+6. **Human Centered Design**
 
    Ik heb tijdens het vak Human Centered Design een trainingsschema ontworpen voor Larissa, een topsportster die blind is. Daarin heb ik dus een schema gemaakt die voor haar heel goed te gebruiken was. Bij dit project was het alleen wat minder belangrijk om voor een blind persoon deze applicatie te maken, want mensen die niks kunnen zien mogen ook niet autorijden. Wel heb ik een aantal eenvoudige dingen toegevoegd die het makkelijker maken om met behulp van de tab-toets gemakkelijker door de app heen te gaan. Dit heb ik gedaan door ```tabindex``` toe te voegen. Op de kaart was dit overigens wat lastiger om goed voor elkaar te krijgen. 
 
