@@ -473,8 +473,69 @@ async function getChargingStations(coordinations) {
 }
 ```
 
-To connect the provider of the charging station to the provider of the API of the CO2 emission, I created a variable SUSTAINDATA which consists of the name of the provider and the value of the co2 emissions. Then I connect the provider of the charging station to the other providers and add the sustain value to the data objects.
+To connect the provider of the charging station to the provider of the API of the CO2 emission, I created a variable SUSTAINDATA which consists of the name of the provider and the value of the CO2 emissions. Then I connect the provider of the charging station to the other providers and add the sustain value to the data objects.
 
-Then on the last line I send the data back to the client, so that I can render the charging stations on the map. To make sure that all the users, also people who are colorblind, will understand which charging stations are sustainable or unsustainable I used color and icons to display the sustainability. 
+Then on the last line I send the data back to the client, so that I can render the charging stations on the map. To make sure that all the users, also people who are color blind, will understand which charging stations are sustainable or unsustainable I used color and icons to display the sustainability. 
 
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/icons.png" width="300">
+
+When the user clicks on one of the icons, a popup appears. From that popup, the user can choose to see more information about that charging station.
+
+Map | Popup 
+:-------------------------:|:-------------------------:
+![Map](/public/images/icons.png) |  ![Popup](/public/images/popup.png) 
+
+Then the user gets to one of the pages below. 
+
+Sustainable | Pretty sunstainable | Unsustainable
+:-------------------------:|:-------------------------:|:-------------------------:
+![Map](/public/images/pagina-duurzaam.png) |  ![Popup](/public/images/pagina-redelijkduurzaam.png) |  ![Popup](/public/images/pagina-nietduurzaam.png) 
+
+On the page of the sustainable charging station, I reward the user with choosing this charging station by giving him 100 points, in order to eventually be able to plant a tree. On the other pages I try to motivate the user as much as possible to choose a better charging station. For example, they get fewer or no points. And I try to get them to go to another charging station again by showing a green charging station nearby on a map. The code of these pages isn't that exciting, because these pages are mostly content. Furthermore, a map will still appear when the green button is pressed, but with this I create the map again with Mapbox in the same way. Only instead of showing all charging stations, I now only show the most sustainable one in the area. I render it with the code below:
+
+```js
+ const getMin = () => {
+     return geojson.features.map(d => d.properties.sustainability);
+ }
+
+ const getMinValue = () => {
+     return Math.min(...getMin());
+ }
+ let minValue = getMinValue(geojson);
+
+ const minimumValue = geojson.features.find((geojson) => {
+     if (geojson.properties.sustainability == minValue) {
+         let minStation = geojson
+         return minStation
+     }
+ })
+
+ const HTMLMarker = document.createElement('div')
+ HTMLMarker.className = 'custom-marker-green'
+ const marker1 = new mapboxgl.Marker(HTMLMarker, {
+         scale: 0.5,
+     })
+     .setLngLat([minimumValue.geometry.coordinates[0], minimumValue.geometry.coordinates[1]]).setPopup(
+         new mapboxgl.Popup({
+             offset: 25
+         }) // add popups
+         .setHTML(
+             `<div><img id="popup-img" src="/images/green-point.png"><h3 tabindex="0">Duurzame laadpaal</h3></div><p><strong>Beschikbaarheid: </strong>Beschikbaar</p>`
+         ) // give popups the title, description and a button
+     )
+     .addTo(map);
+ map.flyTo({
+     zoom: 15,
+     center: [minimumValue.geometry.coordinates[0], minimumValue.geometry.coordinates[1]]
+ })
+ }
+```
+I map over all data. And I say that the lowest value of sustainability must be found. I then return the object with the lowest value. And with that, another marker is created on the map.
+
+Then there is the last page, the profile page.
+
+<img src="/public/images/pagina-profiel.png" width="300">
+
+Here the user can see how many points he has already saved and how many he still needs to be able to plant a tree. And it also shows the last charging sessions.
+
+That is the application I created to inform the user on which charging station in the most sustainable. And where I motivate the user to pick for the most sustainable one.
