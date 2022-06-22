@@ -225,6 +225,10 @@ map.addControl(
 );
 ```
 
+If the user does not give permission to sharing their location, then this popup will show:
+
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popup-location.png" width="300">
+
 If the user gives permission to sharing their location, then the map will automatically load the charging stations at their location. These charging stations are displayed with different icons. The green icons stand for sustainable charging stations. The orange icons stand for reasonably sustainable charging stations. And the red icons stand for  unsustainable charging stations. To determine whether a charging station is sustainable at that moment or not I calculate the average of the 
 co2 emissions. I do that like this:
 
