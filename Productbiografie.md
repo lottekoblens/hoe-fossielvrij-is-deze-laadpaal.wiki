@@ -374,7 +374,7 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 5. **Real Time Web**
 
-   Sockets
+   Om real time de locatie van de gebruiker binnen te krijgen, heb ik gebruik gemaakt van sockets.io. Hiermee haal ik client side de locatie van de gebruiker op, die verstuur ik met sockets naar de server. Op de server haal ik vervolgens de data van de laadpalen binnen in de regio van de locatie van de gebruiker. De data die ik dan daarmee ophaal, verstuur ik vervolgens met behulp van sockets weer naar de client, zodat de laadpalen op de kaart geladen kunnen worden. 
 
 6. **Human Centered Design**
 
