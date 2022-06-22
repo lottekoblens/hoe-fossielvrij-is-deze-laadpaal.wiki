@@ -483,13 +483,13 @@ When the user clicks on one of the icons, a popup appears. From that popup, the 
 
 Map | Popup 
 :-------------------------:|:-------------------------:
-![Map](/public/images/icons.png) |  ![Popup](/public/images/popup.png) 
+![Map](https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/icons.png) |  ![Popup](https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/popup.png) 
 
 Then the user gets to one of the pages below. 
 
 Sustainable | Pretty sunstainable | Unsustainable
 :-------------------------:|:-------------------------:|:-------------------------:
-![Map](/public/images/pagina-duurzaam.png) |  ![Popup](/public/images/pagina-redelijkduurzaam.png) |  ![Popup](/public/images/pagina-nietduurzaam.png) 
+![Map](https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-duurzaam.png) |  ![Popup](https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-redelijkduurzaam.png) |  ![Popup](https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-nietduurzaam.png) 
 
 On the page of the sustainable charging station, I reward the user with choosing this charging station by giving him 100 points, in order to eventually be able to plant a tree. On the other pages I try to motivate the user as much as possible to choose a better charging station. For example, they get fewer or no points. And I try to get them to go to another charging station again by showing a green charging station nearby on a map. The code of these pages isn't that exciting, because these pages are mostly content. Furthermore, a map will still appear when the green button is pressed, but with this I create the map again with Mapbox in the same way. Only instead of showing all charging stations, I now only show the most sustainable one in the area. I render it with the code below:
 
@@ -534,7 +534,7 @@ I map over all data. And I say that the lowest value of sustainability must be f
 
 Then there is the last page, the profile page.
 
-<img src="/public/images/pagina-profiel.png" width="300">
+<img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-profiel.png" width="300">
 
 Here the user can see how many points he has already saved and how many he still needs to be able to plant a tree. And it also shows the last charging sessions.
 
