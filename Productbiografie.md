@@ -350,7 +350,9 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 4. Progressive Web Apps
 
-   Om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een Iphone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
+   Om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een iPhone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
+
+   Daarnaast heb ik de package compression gebruikt. Daarmee worden verzoeken die door de middleware gaan, gecomprimeerd.
 
 5. Real Time Web
 
