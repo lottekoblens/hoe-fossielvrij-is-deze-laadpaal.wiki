@@ -330,9 +330,6 @@ Op deze pagina probeer ik ook de gebruiker te motiveren om te kiezen voor een du
 
 ## Reflectie
 
-Aan het eind van het project reflecteer je systematisch op je werk en het proces. Aan de hand van de vak-rubrics schrijf je welke vakken wel of niet aan bod zijn gekomen en waarom. Zo krijg je een goed beeld van je eigen niveau, mogelijke aandachtspunten in techniek, interactie en/of aspecten van het design-proces waar je je nog op kan verbeteren.
-
-### Hoe is het project gegaan?
 
 ### Reflectie per vak
 
@@ -350,9 +347,11 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 3. **Browser Technologies**
 
-   Custom properties worden niet overal goed ondersteund. Daarom heb ik een fallback toegevoegd voor elementen die kleuren of waardes krijgen door middel van custom properties. Zodat wanneer deze niet ondersteund worden, de elementen wel nog een kleur hebben. Daarnaast heb ik @supports en @supports not gebruikt in mijn CSS. 
+   Ik vond het bij dit project lastig om de dingen uit het van Browser Technologies toe te passen. Zo werkt mijn applicatie bijvoorbeeld niet als de gebruiker JavaScript uitzet. Dit heb ik overigens met Koop wel besproken en hij gaf aan dat het niet erg is als het echt niet anders kan. Verder zijn er wel een paar dingen die ik in dit project heb toegepast:
 
-   Verder heb ik in mijn JavaScript ook feature detection toegepast. Zoals bijvoorbeeld hier:
+   * Custom properties worden niet overal goed ondersteund. Daarom heb ik een fallback toegevoegd voor elementen die kleuren of waardes krijgen door middel van custom properties. Zodat wanneer deze niet ondersteund worden, de elementen wel nog een kleur hebben.  
+   * @supports en @supports not gebruikt in de CSS, hiermee zorg ik ervoor als dingen niet ondersteund worden, ik wel een andere styling toepas.
+   * JavaScript feature detection toegepast. Zoals bijvoorbeeld hier:
 
    ```js 
    const getUserLocation = () => {
@@ -365,19 +364,30 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
    ```
    Hiermee check ik eerst of navigator.geolocation ondersteund wordt. Als dat zo is dan wordt de code uitgevoerd. Als het niet zo is dan wordt 
  er een popup getoond waarin staat: 'De browser support geolocation niet'. 
+   * Sockets, omdat ik sockets.io gebruik is er een ingebouwde fallback. Hier hoef ik dus verder zelf niks voor te bedenken.
 
 4. **Progressive Web Apps**
 
-   Om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een iPhone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
+   Bij het vak Progressive Web Apps was het vooral van belang om de performance van je app te verhogen. Maar ik vond het wel lastig om dat bij dit vak nog toe te voegen, omdat ik daar nog maar weinig tijd voor had om te implementeren. Maar om ervoor te zorgen dat ik een custom offline pagina kon maken, heb ik een service worker toegevoegd. Daarbij is ook de manifest.json file aan het project toegevoegd. Hiermee heb ik ervoor gezorgd dat de gebruiker de applicatie als een soort app kan gebruiken. Op een iPhone kan je de website bijvoorbeeld op je beginscherm plaatsen, waardoor het net een app is. Dit is iets wat de klant ook bij mij als feedback had gegeven. Ze zouden het heel tof vinden als het een progressive web app gevoel zou hebben, dus dat heb ik ook toegevoegd. 
 
-   Daarnaast heb ik de package compression gebruikt. Daarmee worden verzoeken die door de middleware gaan, gecomprimeerd.
+   Daarnaast heb ik de package compression gebruikt. Daarmee worden verzoeken die door de middleware gaan, gecomprimeerd. Dit is een manier om de performance te verbeteren. 
 
 5. **Real Time Web**
 
-   Om real time de locatie van de gebruiker binnen te krijgen, heb ik gebruik gemaakt van sockets.io. Hiermee haal ik client side de locatie van de gebruiker op, die verstuur ik met sockets naar de server. Op de server haal ik vervolgens de data van de laadpalen binnen in de regio van de locatie van de gebruiker. De data die ik dan daarmee ophaal, verstuur ik vervolgens met behulp van sockets weer naar de client, zodat de laadpalen op de kaart geladen kunnen worden. 
+   Bij het vak Real Time Web hebben we geleerd om te werken met Sockets. Dit heb ik in dit project ook gebruikt. Om real time de locatie van de gebruiker binnen te krijgen, heb ik gebruik gemaakt van sockets.io. Hiermee haal ik client side de locatie van de gebruiker op, die verstuur ik met sockets naar de server. Op de server haal ik vervolgens de data van de laadpalen binnen in de regio van de locatie van de gebruiker. De data die ik dan daarmee ophaal, verstuur ik vervolgens met behulp van sockets weer naar de client, zodat de laadpalen op de kaart geladen kunnen worden. 
 
 6. **Human Centered Design**
 
    Ik heb tijdens het vak Human Centered Design een trainingsschema ontworpen voor Larissa, een topsportster die blind is. Daarin heb ik dus een schema gemaakt die voor haar heel goed te gebruiken was. Bij dit project was het alleen wat minder belangrijk om voor een blind persoon deze applicatie te maken, want mensen die niks kunnen zien mogen ook niet autorijden. Wel heb ik een aantal eenvoudige dingen toegevoegd die het makkelijker maken om met behulp van de tab-toets gemakkelijker door de app heen te gaan. Dit heb ik gedaan door ```tabindex``` toe te voegen. Op de kaart was dit overigens wat lastiger om goed voor elkaar te krijgen. 
 
    Verder heb ik op de kaart verschillende iconen staan voor de laadpalen. Hiermee beeld ik uit hoe duurzaam een laadpaal is. Deze iconen hebben kleuren: rood, oranje en groen. Maar om rekening te houden met mensen die kleurenblind zijn, heb ik in deze iconen ook afbeeldingen geplaatst waaruit de gebruiker ook kan opmaken of het om een duurzame of niet duurzame laadpaal gaat. 
+
+### Hoe is het project gegaan?
+
+Tijdens het schrijven van de reflectie van de vakken, besef ik dat er toch wel veel van de vakken terugkomt in mijn applicatie. Ik heb tijdens de minor al een hoop geleerd, maar ik besef hiervan vaak al niet meer dat ik dit toepas. Tijdens dit project heb ik mezelf ook eigenlijk best wel verbaasd over hoeveel ik voor elkaar heb gekregen en dat is dan gelukt door de dingen die ik allemaal tijdens de minor heb geleerd. 
+
+De meesterproef zelf vond ik in het begin nog wel lastig en wist ik nog niet helemaal welke kant ik op wilde met mijn applicatie. We waren allemaal wel een beetje in dezelfde richting aan het werken en ik wilde me juist gaan onderscheiden. Ik heb me daarom echt heel erg gefocust op het motiveren van de gebruiker om voor de meest duurzame laadpaal te kiezen. Daar heb ik geprobeerd een soort van spel element voor te gebruiken. Als de gebruiker nu namelijk kiest voor een duurzame laadpaal krijgt hij veel punten. Als de gebruiker dan op een gegeven moment duizend punten heeft, dan kan hij een boom planten. Ik ben daarbij blij hoe dat uiteindelijk is geworden. 
+
+Ik ben zelf erg tevreden met het eindresultaat en van de opdrachtgever kreeg ik eigenlijk ook alleen maar positieve feedback. Dit is de feedback die zij gaven bij de eindpresentatie:
+
+Je motiveert de gebruiker erg goed om voor de duurzame keuze te gaan. En heel tof om er een soort spelelement in te hebben toegevoegd. En dat je daardoor de gebruiker echt probeert over te halen om voor de duurzame laadpalen te kiezen.  In de toekomst zou je zelfs een soort van tamagotchi met de boom kunnen uitwerken, dus dat je je boom levend moet houden door duurzaam te laden. 
