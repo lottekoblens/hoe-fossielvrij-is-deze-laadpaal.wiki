@@ -248,6 +248,21 @@ Ik vind dit zelf nog niet de meest mooie code, maar weet op dit moment nog geen 
 
 Op dit moment ziet de website er op deze manier uit. Ik heb nu informatie over de laadpaal in de popup bij de laadpaal gezet. Uiteindelijk ben ik van plan om dit visueel weer te geven.
 
+### Design review
+- In januari moet je 15 bomen planten om je CO2 uitstoot te compenseren, dus dat je bijhoudt per laadsessie hoeveel bomen dat kost
+- Schermen bouwen met wat je wilt gaan doen
+- Als je aan het laden bent dat je bijvoorbeeld een boom hebt waar de blaadjes steeds vanaf vallen.
+- Focus op het compenseren van je laadsessies
+- Ook de schaal maken met de bomen erin verwerkt
+
+### Code review
+- Issues koppelen aan commits
+- Modulair maken
+- States (zero, default, error)
+- Als je locatie niet wil aanzetten, dat je dan gebruiker locatie laat kiezen
+- Voor de schaal kan je nog kijken of je d3 kan gebruiken
+- Je kan de gebruiker de keuze geven of je relatief of absoluut wilt. Dus wil je op basis van hoe het nu is weten waar je het meest duurzaam kan laden of wil je weten wanneer je het beste kunt gaan laden. (Dit zijn future opties, als je eraan toe komt is het mooi meegenomen anders niet)
+
 ## Derde sprint
 
 ### Planning derde sprint:
@@ -293,6 +308,15 @@ Hierbij zeg ik dus als de waarde van de sustainability kleiner is dan het gemidd
 
 In de eerste afbeelding is ook te zien dat ik een zero state heb toegevoegd. Ik leg hierbij de gebruikers uit waar de applicatie voor dient en hoe ze de applicatie kunnen gebruiken.
 
+### Design review
+- Antwoord op vraag of er geen duurzamere is
+- Titel aanpassen: Deze laadpaal is niet zo heel erg duurzaam
+- Minder punten wanneer het dus eigenlijk op dit moment niet duurzaam is op te laden, maar je wel kiest voor de meest duurzame laadpaal
+
+### Code review
+- Hoe kan ik de data van de laadpaal doorgeven naar een andere pagina? Door in url ?uniquekey=3535645 te plaatsen 
+- Is optimalisatie: Fog of war, alleen laden welke laadpalen er in de viewport te zien zijn
+
 ## Vierde sprint
 
 ### Planning vierde sprint: 
@@ -327,6 +351,12 @@ Als je op de rode iconen klikt, kom je op deze pagina:
 <img src="https://github.com/lottekoblens/hoe-fossielvrij-is-deze-laadpaal/blob/main/public/images/pagina-nietduurzaam.png" width="350">
 
 Op deze pagina probeer ik ook de gebruiker te motiveren om te kiezen voor een duurzamere laadpaal. Ik laat voor nu een afbeelding zien waarop een groene laadpaal getoond wordt. Dit wil ik nog met echte data e.d. maar voor nu heb ik dat nog niet werkend. Verder heb ik een animatie van een boom die zijn blaadjes verliest toegevoegd om de gebruiker te laten zien dat deze laadsessie niet goed is voor het klimaat.
+
+### Feedback opdrachtgever
+- Probeer te zorgen voor een meer webapplicatie idee, dus pwa (manifest.json)
+- Tekst 100 meter verder lopen is niet zo erg aanpassen naar het is 100 meter verder lopen, dit kost je ongeveer 2 minuten
+- Kijken of ik kleur en vorm misschien kan combineren voor de duurzaamheid aanduiding
+
 
 ## Reflectie
 
