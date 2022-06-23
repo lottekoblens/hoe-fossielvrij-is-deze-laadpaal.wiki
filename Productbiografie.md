@@ -346,7 +346,7 @@ Aan het eind van het project reflecteer je systematisch op je werk en het proces
 
 2. **WAFS**
 
-   Ik ben mijn code in de laatste week gaan refactoren en heb mijn client side JavaScript opgedeeld in modules. Eerst was het namelijk één lang JavaScript bestand en dat werd heel erg onoverzichtelijk. Dat is dan ook de reden dat ik mijn code in modules heb gezet.
+   Bij het vak WAFS zijn we gaan werken met Express en NodeJS. Dit had ik daarvoor wel een keer eerder gedaan, maar ik had er nog niet heel veel ervaring mee. Tijdens de minor heb ik overigens heel vaak hiermee gewerkt, waardoor ik dit nu eigenlijk vrij eenvoudig vind om mee te werken. Ik kan een project nu heel eenvoudig met Express en NodeJS opzetten. Dit heb ik dan ook bij de meesterproef gedaan. Daarbij hebben we in het vak WAFS onze code vaak gerefactored. Dat heb ik bij het project van de meesterproef dan ook gedaan. In de laatste week heb ik mijn lange client side JavaScript bestand opgedeeld in modules. Dit maakt de code een stuk overzichtelijker
 
 3. **Browser Technologies**
 
